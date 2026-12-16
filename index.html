@@ -98,14 +98,22 @@ button:focus-visible,input:focus-visible{outline:3px solid var(--teal);outline-o
 </form>
 <p class="ej">Ejemplos: «café 2500», «carne 12000 para el almuerzo», «me pagaron 450000 de comisión», «anuncios Meta 15000».</p>
 </div>
-<form class="card" id="bien" hidden>
-  <p style="margin:0 0 4px;font-weight:600;font-size:18px">Bienvenido. Cuéntame un poco de ti</p>
-  <p class="tag" style="margin:0 0 12px">Así la IA clasifica tus gastos según tu vida. Solo tú ves esto.</p>
-  <div class="lim" style="margin:0;padding:0;border:0;background:none">
-    <label>Tu nombre<input name="nombre" autocomplete="given-name"></label>
-    <label>Nombres de tus hijos (separados por coma)<input name="hijos" placeholder="Si no tienes, déjalo vacío"></label>
-    <label style="grid-column:1/-1">¿Tienes un negocio? ¿De qué?<input name="negocio" placeholder="Ej: vendo ropa por Instagram. Si no, déjalo vacío"></label>
-    <div class="acts"><button class="ok" type="submit">Guardar</button><button class="no" type="button" id="bienX">Ahora no</button></div>
+<style>
+#bien:not([hidden]){position:fixed;inset:0;z-index:100;display:grid;place-items:center;padding:20px;background:rgba(18,17,43,0.85);backdrop-filter:blur(4px)}
+.bien-inner{background:var(--bg);border:1px solid var(--line);border-radius:20px;padding:clamp(20px,4vw,32px);width:min(480px,100%);box-shadow:0 24px 64px rgba(0,0,0,0.35)}
+.bien-inner h2{margin:0 0 4px}
+.bien-inner .tag{margin:0 0 20px}
+</style>
+<form id="bien" hidden>
+  <div class="bien-inner">
+    <h2>Bienvenido 👋</h2>
+    <p class="tag">Cuéntame un poco de ti para clasificar mejor tus gastos. Solo tú ves esto.</p>
+    <div class="lim" style="margin:0;padding:0;border:0;background:none">
+      <label>Tu nombre<input name="nombre" autocomplete="given-name"></label>
+      <label>Nombres de tus hijos (separados por coma)<input name="hijos" placeholder="Si no tienes, déjalo vacío"></label>
+      <label style="grid-column:1/-1">¿Tienes un negocio? ¿De qué?<input name="negocio" placeholder="Ej: vendo ropa por Instagram. Si no, déjalo vacío"></label>
+      <div class="acts"><button class="ok" type="submit">Guardar</button><button class="no" type="button" id="bienX">Ahora no</button></div>
+    </div>
   </div>
 </form>
 <div class="card" id="pend" hidden aria-live="polite"></div>
