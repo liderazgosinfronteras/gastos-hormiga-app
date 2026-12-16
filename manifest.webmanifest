@@ -1,0 +1,15 @@
+{
+  "name": "Gastos Hormiga",
+  "short_name": "Hormigas",
+  "description": "Encuentra los gastos chicos que se comen tu plata.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#1F1E46",
+  "theme_color": "#1F1E46",
+  "lang": "es",
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
