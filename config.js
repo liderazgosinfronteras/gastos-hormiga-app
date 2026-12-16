@@ -1,6 +1,4 @@
-// Pega aquí los datos de tu proyecto de Supabase (Paso 3 de la guía).
-// Estos dos valores son públicos: está bien que estén en el navegador.
 window.CONFIG = {
-  SUPABASE_URL: "https://TU-PROYECTO.supabase.co",
-  SUPABASE_ANON_KEY: "TU_ANON_KEY"
+  SUPABASE_URL: "https://jwuhufxryxpfnbfielxu.supabase.co",
+  SUPABASE_ANON_KEY: "sb_publishable_jc0cKwu_MH9RX-Uai_X-Qw_3jbs4KEx"
 };
