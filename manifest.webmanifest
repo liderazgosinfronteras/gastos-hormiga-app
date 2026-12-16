@@ -1,6 +1,6 @@
 {
-  "name": "Gastos Hormiga",
-  "short_name": "Hormigas",
+  "name": "Gastos Hormiga LSF",
+  "short_name": "GH LSF",
   "description": "Encuentra los gastos chicos que se comen tu plata.",
   "start_url": "/",
   "display": "standalone",
